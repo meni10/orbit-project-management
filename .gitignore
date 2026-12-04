@@ -1,0 +1,25 @@
+# Environment files
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Local PostgreSQL data & runtime PIDs/logs
+.pgdata/
+.pids/
+logs/
+*.log
+*.pid
